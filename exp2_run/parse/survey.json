@@ -1,0 +1,414 @@
+[
+  {
+    "section": "Test",
+    "content": [
+      "\n",
+      {
+        "section": "Informed_consent1",
+        "content": [
+          "\n",
+          "Today's date is January 10, 2022\n",
+          "\n",
+          {
+            "instruction": "Disclaimer",
+            "content": "DISCLAIMER: This is a two-part survey. After completing part one today you will be invited to participate in part two.\n\n"
+          },
+          {
+            "instruction": "Informed_consent1",
+            "content": "I am asking you to participate in a research study. I will describe this study to you.\n\nWhat the study is about\n-----------------------\nYou will be asked to answer various questions about your political ideology and beliefs, thinking style, and various demographics.\n\nWhat we will ask you to do\n--------------------------\nYou will be asked to answer various questions about your political ideology and beliefs, thinking style, general knowledge questions, and various demographics. The survey should take around 14 minutes.\n\nRisks and discomforts\n---------------------\nI do not anticipate any risks from participating in this research.\n\nBenefits\n--------\nThere are no direct benefits from this research. However, information gained from this research may help us form a better understanding of whether there are individual differences in confidence.\n\nPrivacy/Confidentiality/Data Security\n-------------------------------------\nParticipation will be anonymous. Original electronic data will be stored securely with password protection. Only the primary researcher will have access to the original electronic data. We anticipate that your participation in this survey presents no greater risk than everyday use of the Internet.\n\nSharing De-identified Data Collected in this Research\n-----------------------------------------------------\nDe-identified data from this study may be shared with the research community at large to advance science. We will remove or code any personal information that could identify you before files are shared with other researchers to ensure that, by current scientific standards and known methods, no one will be able to identify you from the information we share. Despite these measures, we cannot guarantee anonymity of your personal data.\n\nTaking part is voluntary\n------------------------\nYour involvement in this study is voluntary and you may refuse to participate before the study begins, discontinue at any time, or skip any questions/procedures that may make you feel uncomfortable. You may skip questions with no penalty and no effect on the compensation earned before withdrawing; however, you will only be compensated for the study if you complete it. You can choose not to participate if you are uncomfortable with this condition.\n\nStatement of Consent\n--------------------\nPlease type \"I approve\" if you consent to continue with this study. Otherwise, please close your browser window.\n\nThis consent form will be kept by the researcher for five years beyond the end of the study.\n\n",
+            "answer": "I approve"
+          }
+        ]
+      },
+      "\n",
+      {
+        "section": "Demographics",
+        "content": [
+          "\n",
+          {
+            "instruction": "Demographics Response Instructions",
+            "content": "For the following questions, where letters are given as alternatives, please only provide a single letter to indicate your response. For example, if you were asked, \"Which of the following times of day do you prefer?  (A) Morning, (B) Afternoon, (C) Evening, (D) Night,\" then to indicate that you prefer the evening, respond only with \"C\".\n\n"
+          },
+          {
+            "question": "Age",
+            "content": "What is your age?\n\n",
+            "answer": ""
+          },
+          {
+            "question": "Gender",
+            "content": "What is your gender?\n(A) Male, (B) Female, (C) Other\n\n",
+            "answer": ""
+          },
+          {
+            "question": "Ethnicity",
+            "content": "Please choose whichever ethnicity that you identify with (you may choose more than one option):\n(A) White/Caucasian, (B) Black or African American, (C) American Indian or Alaska Native, (D) Asian, (E) Native Hawaiian or Pacific Islander, (F) other (specify)\n\n",
+            "answer": ""
+          },
+          {
+            "question": "Education",
+            "content": "What is the highest level of school you have completed or the highest degree you have received?\n(A) Less than high school degree, (B) High school graduate (high school diploma or equivalent including GED), (C) Some college but no degree, (D) Associate degree in college (2-year), (E) Bachelor's degree in college (4-year), (F) Master's degree, (G) Doctoral degree, (H) Professional degree\n\n",
+            "answer": ""
+          },
+          {
+            "question": "Party",
+            "content": "Which of the following best describes your political position?\n(A) Democrat, (B) Republican, (C) Independent, (D) Other (specify)\n\n",
+            "answer": ""
+          },
+          {
+            "question": "Social_Conserv",
+            "content": "On social issues I am:\n(A) Strongly Liberal, (B) Somewhat Liberal, (C) Moderate, (D) Somewhat Conservative, (E) Strongly Conservative\n\n",
+            "answer": ""
+          },
+          {
+            "question": "Economic_Conserv",
+            "content": "On economic issues I am:\n(A) Strongly Liberal, (B) Somewhat Liberal, (C) Moderate, (D) Somewhat Conservative, (E) Strongly Conservative\n\n",
+            "answer": ""
+          },
+          {
+            "question": "Income",
+            "content": "Information about income is very important to understand.  Would you please give your best guess? Please indicate the answer that includes your entire household income in (the previous year) before taxes.\n(A) Less than $10,000, (B) $10,000 to $19,999, (C) $20,000 to $29,999, (D) $30,000 to $39,999, (E) $40,000 to $49,999, (F) $50,000 to $59,999, (G) $60,000 to $69,999, (H) $70,000 to $79,999, (I) $80,000 to $89,999, (J) $90,000 to $99,999, (K) $100,000 to $149,999, (L) $150,000 or more\n\n",
+            "answer": ""
+          },
+          {
+            "question": "Dem_check",
+            "content": "Below is a list of leisure activities. If you are reading this, please choose the \"other\" box below and type in \"I read the instructions\".\n(A) Sports, (B) Television, (C) Computer games, (D) Surfing the internet, (E) Board games, (F) Camping, (G) Spending time with family and friends, (H) Other (specify)\n\n",
+            "answer": "(H), I read the instructions"
+          }
+        ]
+      },
+      "\n",
+      {
+        "section": "Question_Block_1",
+        "content": [
+          "\n",
+          {
+            "instruction": "Question Block 1 Instructions",
+            "content": "For the following questions, please be as brief as possible in your response. You might also be asked to indicate how confident you are in your response to some questions. For these confidence questions simply provide a numeric response from 0% to 100%.\n\n"
+          },
+          {
+            "question": "Dogcat",
+            "content": "Puppy is to dog as kitten is to?\n\n",
+            "answer": "Cat"
+          },
+          {
+            "instruction": "Inst",
+            "content": "In the next section of this study, you will be asked several questions. Please do your best to answer as accurately as possible.\n\n"
+          },
+          {
+            "question": "CRT1_1",
+            "content": "The ages of Mark and Adam add up to 28 years total. Mark is 20 years older than Adam. How many years old is Adam? (Please enter a number)\n\n",
+            "answer": ""
+          },
+          {
+            "question": "CRT1_1_conf",
+            "content": "How confident are you that you are correct?\n0 % (not at all confident) -- 100% (highly confident)\n\n",
+            "answer": ""
+          },
+          {
+            "question": "CRT1_3",
+            "content": "On a loaf of bread, there is a patch of mold. Every day, the patch doubles in size. If it takes 40 days for the patch to cover the entire loaf of bread, how many days would it take for the patch to cover half of the loaf of bread? (Please enter a number)\n\n",
+            "answer": ""
+          },
+          {
+            "question": "CRT1_3_conf",
+            "content": "How confident are you that you are correct?\n0 % (not at all confident) -- 100% (highly confident)\n\n",
+            "answer": ""
+          },
+          {
+            "question": "CRT3_2",
+            "content": "A farmer had 15 sheep and all but 8 died. How many are left? (Please enter a number)\n\n",
+            "answer": ""
+          },
+          {
+            "question": "CRT3_2_conf",
+            "content": "How confident are you that you are correct?\n0 % (not at all confident) -- 100% (highly confident)\n\n",
+            "answer": ""
+          },
+          {
+            "question": "CRT3_4",
+            "content": "How many cubic feet of dirt are there in a hole that is 3' deep x 3' wide x 3' long?\n\n",
+            "answer": ""
+          },
+          {
+            "question": "CRT3_4_conf",
+            "content": "How confident are you that you are correct?\n0 % (not at all confident) -- 100% (highly confident)\n\n",
+            "answer": ""
+          },
+          {
+            "question": "CRT_8",
+            "content": "Jerry received both the 15th highest and the 15th lowest mark in the class. How many students are in the class?\n\n",
+            "answer": ""
+          },
+          {
+            "question": "CRT_8_conf",
+            "content": "How confident are you that you are correct?\n0 % (not at all confident) -- 100% (highly confident)\n\n",
+            "answer": ""
+          },
+          {
+            "question": "CRT_Est_1",
+            "content": "You just received 5 word problems. How many of these do you think you answered correctly?\n\n(Please enter a number from 0 to 5 to indicate how many of the problems you think you answered correctly.)\n\n",
+            "answer": ""
+          },
+          {
+            "question": "CRT_Est_other_1",
+            "content": "How many of these do you think other participants answered correctly?\n\n",
+            "answer": ""
+          },
+          {
+            "question": "BNT_1",
+            "content": "Imagine we are throwing a five-sided die 50 times. On average, out of these 50 throws how many times would this five-sided die show an odd number (1, 3 or 5)?\n\n",
+            "answer": ""
+          },
+          {
+            "question": "BNT_1_conf",
+            "content": "How confident are you that you are correct?\n0 % (not at all confident) -- 100% (highly confident)\n\n",
+            "answer": ""
+          },
+          {
+            "question": "BNT_2",
+            "content": "Out of 1,000 people in a small town 500 are members of a choir. Out of these 500 members in the choir 100 are men. Out of the 500 inhabitants that are not in the choir 300 are men. What is the probability that a randomly drawn man is a member of the choir? (please indicate the probability in percent).\n\n",
+            "answer": ""
+          },
+          {
+            "question": "BNT_2_conf",
+            "content": "How confident are you that you are correct?\n0 % (not at all confident) -- 100% (highly confident)\n\n",
+            "answer": ""
+          },
+          {
+            "question": "Num_1",
+            "content": "Imagine that we roll a fair, six-sided die 1000 times. Out of 1000 rolls, how many times do you think the die would come up as an even number?\n\n",
+            "answer": ""
+          },
+          {
+            "question": "Num_1_conf",
+            "content": "How confident are you that you are correct?\n0 % (not at all confident) -- 100% (highly confident)\n\n",
+            "answer": ""
+          },
+          {
+            "question": "Num_3",
+            "content": "In ACME PUBLISHING SWEEPSTAKES, the chance of winning a car is 1 in 1,000.\nWhat percent of tickets to ACME PUBLISHING SWEEPSTAKES win a car?\n\n",
+            "answer": ""
+          },
+          {
+            "question": "Num_3_conf",
+            "content": "How confident are you that you are correct?\n0 % (not at all confident) -- 100% (highly confident)\n\n",
+            "answer": ""
+          },
+          {
+            "question": "BNT_Exp3",
+            "content": "If Person A's risk of getting a disease is 1% in ten years, and person B's risk isdouble that of A's, what is B's risk?\n\n",
+            "answer": ""
+          },
+          {
+            "question": "BNT_Exp3_conf",
+            "content": "How confident are you that you are correct?\n0 % (not at all confident) -- 100% (highly confident)\n\n",
+            "answer": ""
+          },
+          {
+            "question": "BNT_Est_1",
+            "content": "You just received a set of 5 problems. How many of these do you think you answered correctly?\n\n(Please enter a number from 0 to 5 to indicate how many of the problems you think you answered correctly.)\n\n",
+            "answer": ""
+          },
+          {
+            "question": "BNT_Est_other_1",
+            "content": "How many of these do you think other participants answered correctly?\n\n",
+            "answer": ""
+          },
+          {
+            "question": "Check_2",
+            "content": "We would like to get a sense of your general preferences.\n\nMost modern theories of decision making recognize that decisions do not take place in a vacuum. Individual preferences and knowledge, along with situational variables can greatly impact the decision process. To demonstrate that you've read this much, just go ahead and select both red and green among the alternatives below, no matter what your favorite color is. Yes, ignore the question below and select both of those options.\n\nWhat is your favorite color?\n(A) White, (B) Black, (C) Red, (D) Pink, (E) Green, (F) Blue\n\n",
+            "answer": "C, E"
+          }
+        ]
+      },
+      "\n"
+    ]
+  },
+  "\n",
+  {
+    "section": "Retest",
+    "content": [
+      "\n",
+      {
+        "section": "Informed_consent2",
+        "content": [
+          "\n",
+          "Today's date is January 26, 2022\n",
+          "\n",
+          "DISCLAIMER: This is a two-part survey. You completed the first part 15 days ago.  You are now invited to participate in part two.\n",
+          "\n",
+          "I am asking you to participate in a research study. I will describe this study to you.\n",
+          "\n",
+          "What the study is about\n",
+          "-----------------------\n",
+          "You will be asked to answer various questions about your political ideology and beliefs, thinking style, and various demographics.\n",
+          "\n",
+          "What we will ask you to do\n",
+          "--------------------------\n",
+          "You will be asked to answer various questions about your political ideology and beliefs, thinking style, general knowledge questions, and various demographics. The survey should take around 14 minutes.\n",
+          "\n",
+          "Risks and discomforts\n",
+          "---------------------\n",
+          "I do not anticipate any risks from participating in this research.\n",
+          "\n",
+          "Benefits\n",
+          "--------\n",
+          "There are no direct benefits from this research. However, information gained from this research may help us form a better understanding of whether there are individual differences in confidence.\n",
+          "\n",
+          "Privacy/Confidentiality/Data Security\n",
+          "-------------------------------------\n",
+          "Participation will be anonymous. Original electronic data will be stored securely with password protection. Only the primary researcher will have access to the original electronic data. We anticipate that your participation in this survey presents no greater risk than everyday use of the Internet.\n",
+          "\n",
+          "Sharing De-identified Data Collected in this Research\n",
+          "-----------------------------------------------------\n",
+          "De-identified data from this study may be shared with the research community at large to advance science. We will remove or code any personal information that could identify you before files are shared with other researchers to ensure that, by current scientific standards and known methods, no one will be able to identify you from the information we share. Despite these measures, we cannot guarantee anonymity of your personal data.\n",
+          "\n",
+          "Taking part is voluntary\n",
+          "------------------------\n",
+          "Your involvement in this study is voluntary and you may refuse to participate before the study begins, discontinue at any time, or skip any questions/procedures that may make you feel uncomfortable. You may skip questions with no penalty and no effect on the compensation earned before withdrawing; however, you will only be compensated for the study if you complete it. You can choose not to participate if you are uncomfortable with this condition.\n",
+          "\n",
+          "Statement of Consent\n",
+          "--------------------\n",
+          {
+            "instruction": "Informed_consent2",
+            "content": "\nPlease type \"I approve\" if you consent to continue with this study. Otherwise, please close your browser window.\n\nThis consent form will be kept by the researcher for five years beyond the end of the study.\n\n",
+            "answer": "I approve"
+          }
+        ]
+      },
+      "\n",
+      {
+        "section": "Question_Block_2",
+        "content": [
+          "\n",
+          {
+            "instruction": "Question Block 2 Instructions",
+            "content": "For the following questions, please be as brief as possible in your response. You might also be asked to indicate how confident you are in your response to some questions. For these confidence questions simply provide a numeric response from 0% to 100%.\n\n"
+          },
+          {
+            "question": "BNT_3",
+            "content": "Imagine we are throwing a loaded die (6 sides). The probability that the die shows a 6 is twice as high as the probability of each of the other numbers. On average, how many times would the die show the number 6 out of 70 throws?\n\n",
+            "answer": ""
+          },
+          {
+            "question": "BNT_3_conf",
+            "content": "How confident are you that you are correct?\n0 % (not at all confident) -- 100% (highly confident)\n\n",
+            "answer": ""
+          },
+          {
+            "question": "Num_2",
+            "content": "In the BIG BUCKS LOTTERY, the chances of winning a $10.00 prize are 1%. What is your best guess about how many people out of 1,000 would win a $10.00 prize if they each buy a single ticket from BIG BUCKS?\n\n",
+            "answer": ""
+          },
+          {
+            "question": "Num_2_conf",
+            "content": "How confident are you that you are correct?\n0 % (not at all confident) -- 100% (highly confident)\n\n",
+            "answer": ""
+          },
+          {
+            "question": "BNT_Exp6",
+            "content": "If the chance of getting a disease is 20 out of 100, this would be the same as having what percentage chance of getting the disease?\n\n",
+            "answer": ""
+          },
+          {
+            "question": "BNT_Exp6_conf",
+            "content": "How confident are you that you are correct?\n0 % (not at all confident) -- 100% (highly confident)\n\n",
+            "answer": ""
+          },
+          {
+            "question": "BNT_Exp7",
+            "content": "The chance of getting a viral infection is .0005. Out of 10,000 people, about how many people are expected to get infected?\n\n",
+            "answer": ""
+          },
+          {
+            "question": "BNT_Exp7_conf",
+            "content": "How confident are you that you are correct?\n0 % (not at all confident) -- 100% (highly confident)\n\n",
+            "answer": ""
+          },
+          {
+            "question": "BNT_Exp1",
+            "content": "Which of the following numbers represents the biggest risk of getting a disease?\n(A) 1 in 10, (B) 1 in 100, (C) 1 in 1000\n\n",
+            "answer": ""
+          },
+          {
+            "question": "BNT_Exp1_conf",
+            "content": "How confident are you that you are correct?\n0 % (not at all confident) -- 100% (highly confident)\n\n",
+            "answer": ""
+          },
+          {
+            "question": "BNT_Est_2",
+            "content": "You just received a set of 5 problems. How many of these do you think you answered correctly?\n\n(Please enter a number from 0 to 5 to indicate how many of the problems you think you answered correctly.)\n\n",
+            "answer": ""
+          },
+          {
+            "question": "BNT_Est_other_2",
+            "content": "How many of these do you think other participants answered correctly?\n\n",
+            "answer": ""
+          },
+          {
+            "question": "CRT1_2",
+            "content": "If it takes 10 seconds for 10 printers to print out 10 pages of paper, how many seconds will it take 50 printers to print out 50 pages of paper? (Please enter a number)\n\n",
+            "answer": ""
+          },
+          {
+            "question": "CRT1_2_conf",
+            "content": "How confident are you that you are correct?\n0 % (not at all confident) -- 100% (highly confident)\n\n",
+            "answer": ""
+          },
+          {
+            "question": "CRT3_1",
+            "content": "If you're running a race and you pass the person in second place, what place are you in? (Please enter a number)\n\n",
+            "answer": ""
+          },
+          {
+            "question": "CRT3_1_conf",
+            "content": "How confident are you that you are correct?\n0 % (not at all confident) -- 100% (highly confident)\n\n",
+            "answer": ""
+          },
+          {
+            "question": "CRT_7",
+            "content": "Emily's father has three daughters. The first two are named April and May. What is the third daughter's name?\n\n",
+            "answer": ""
+          },
+          {
+            "question": "CRT_7_conf",
+            "content": "How confident are you that you are correct?\n0 % (not at all confident) -- 100% (highly confident)\n\n",
+            "answer": ""
+          },
+          {
+            "question": "CRT_9",
+            "content": "If three elves can wrap three toys in an hour, how many elves are needed to wrap six toys in 2 hours?\n\n",
+            "answer": ""
+          },
+          {
+            "question": "CRT_9_conf",
+            "content": "How confident are you that you are correct?\n0 % (not at all confident) -- 100% (highly confident)\n\n",
+            "answer": ""
+          },
+          {
+            "question": "CRT_10",
+            "content": "In an athletics team, tall members are three times more likely to win a medal than short members. This year the team has won 60 medals so far. How many of these have been won by short athletes?\n\n",
+            "answer": ""
+          },
+          {
+            "question": "CRT_10_conf",
+            "content": "How confident are you that you are correct?\n0 % (not at all confident) -- 100% (highly confident)\n\n",
+            "answer": ""
+          },
+          {
+            "question": "CRT_Est_2",
+            "content": "You just received 5 word problems. How many of these do you think you answered correctly?\n\n(Please enter a number from 0 to 5 to indicate how many of the problems you think you answered correctly.)\n\n",
+            "answer": ""
+          },
+          {
+            "question": "CRT_Est_other_2",
+            "content": "How many of these do you think other participants answered correctly?\n\n",
+            "answer": ""
+          }
+        ]
+      },
+      "\n"
+    ]
+  },
+  "\n"
+]

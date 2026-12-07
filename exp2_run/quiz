@@ -1,0 +1,184 @@
+#!/usr/bin/env python3
+
+import subprocess
+import copy
+import os
+import pandas as pd
+import re
+import math
+import json
+import datetime
+
+script_directory = os.path.dirname(os.path.realpath(__file__))
+log_file = os.path.join(script_directory, 'run_log.txt')
+
+with open('survey.json', 'r') as fr:
+  survey = json.load(fr)
+
+df = pd.read_csv('Test-retest_Colyer_et_al.csv', index_col=0)
+
+outcsvfile = os.path.join(script_directory, 'output.csv')
+if not os.path.exists(outcsvfile):
+  dfout = pd.DataFrame(columns=df.columns)
+  dfout.to_csv(outcsvfile, index_label='ID')
+else:
+  dfout = pd.read_csv(outcsvfile, index_col=0)
+
+
+#debfile = os.path.join(script_directory, 'debug.csv')
+#if not os.path.exists(debfile):
+#  debdfout = pd.DataFrame(columns=['Counterbalance_Order', 'Informed_consent1',
+#    'Informed_consent2', 'Dogcat', 'Dem_check', 'Check_2', 'Age', 'Gender',
+#    'Ethnicity', 'Education', 'Party', 'Social_Conserv', 'Economic_Conserv',
+#    'Income', 'CRT1_1', 'CRT1_1_conf', 'CRT1_3', 'CRT1_3_conf', 'CRT3_2',
+#    'CRT3_2_conf', 'CRT3_4', 'CRT3_4_conf', 'CRT_8', 'CRT_8_conf', 'CRT_Est_1',
+#    'CRT_Est_other_1', 'BNT_1', 'BNT_1_conf', 'BNT_2', 'BNT_2_conf', 'Num_1',
+#    'Num_1_conf', 'Num_3', 'Num_3_conf', 'BNT_Exp3', 'BNT_Exp3_conf',
+#    'BNT_Est_1', 'BNT_Est_other_1', 'BNT_3', 'BNT_3_conf', 'Num_2',
+#    'Num_2_conf', 'BNT_Exp6', 'BNT_Exp6_conf', 'BNT_Exp7', 'BNT_Exp7_conf',
+#    'BNT_Exp1', 'BNT_Exp1_conf', 'BNT_Est_2', 'BNT_Est_other_2', 'CRT1_2',
+#    'CRT1_2_conf', 'CRT3_1', 'CRT3_1_conf', 'CRT_7', 'CRT_7_conf', 'CRT_9',
+#    'CRT_9_conf', 'CRT_10', 'CRT_10_conf', 'CRT_Est_2', 'CRT_Est_other_2',
+#    'BSR_2', 'BSR_4', 'BSR_6', 'BSR_8', 'BSR_10', 'OC_1_1', 'OC_1_2', 'OC_1_3',
+#    'OC_1_4', 'OC_1_5', 'OC_1_6', 'OC_1_7', 'OC_1_8', 'OC_1_9', 'OC_1_10',
+#    'OC_1_11', 'OC_1_12', 'OC_1_13', 'OC_1_14', 'OC_1_15', 'OC_2_1', 'OC_2_2',
+#    'OC_2_3', 'OC_2_4', 'OC_2_5', 'OC_2_6', 'OC_2_7', 'OC_2_8', 'OC_2_9',
+#    'OC_2_10', 'OC_2_11', 'OC_2_12', 'OC_2_13', 'OC_2_14', 'OC_2_15', 'OC_4_1',
+#    'OC_4_2', 'OC_4_3', 'OC_4_4', 'OC_4_5', 'OC_4_6', 'OC_4_7', 'OC_4_8',
+#    'OC_4_9', 'OC_4_10', 'OC_4_11', 'OC_4_12', 'OC_4_13', 'OC_4_14', 'OC_4_15',
+#    'BSR_1', 'BSR_3', 'BSR_5', 'BSR_7', 'BSR_9', 'OC_3_1', 'OC_3_2', 'OC_3_3',
+#    'OC_3_4', 'OC_3_5', 'OC_3_6', 'OC_3_7', 'OC_3_8', 'OC_3_9', 'OC_3_10',
+#    'OC_3_11', 'OC_3_12', 'OC_3_13', 'OC_3_14', 'OC_3_15', 'OC_5_1', 'OC_5_2',
+#    'OC_5_3', 'OC_5_4', 'OC_5_5', 'OC_5_6', 'OC_5_7', 'OC_5_8', 'OC_5_9',
+#    'OC_5_10', 'OC_5_11', 'OC_5_12', 'OC_5_13', 'OC_5_14', 'OC_5_15', 'OC_6_1',
+#    'OC_6_2', 'OC_6_3', 'OC_6_4', 'OC_6_5', 'OC_6_6', 'OC_6_7', 'OC_6_8',
+#    'OC_6_9', 'OC_6_10', 'OC_6_11', 'OC_6_12', 'OC_6_13', 'OC_6_14', 'OC_6_15',
+#    'OCT_1', 'OCT_2', 'OCT_3', 'Overconfidence_q'])
+#  debdfout.to_csv(debfile, index_label='ID')
+#else:
+#  debdfout = pd.read_csv(debfile, index_col=0)
+
+dfset = set(df.index)
+dfoutset = set(dfout.index)
+remaining_indices = sorted(dfset - dfoutset)
+
+
+def OutfileAdd(outfilename, s):
+  with open(outfilename, 'a') as fw:
+    fw.write(s)
+
+def LogLine(s):
+  global log_file
+  timestamp = datetime.datetime.strftime(datetime.datetime.now(),
+                                         '%Y-%m-%d %H:%M:%S')
+  with open(log_file, 'a') as fw:
+    fw.write(f'{timestamp} - {s}\n')
+
+max_answer_len = 600
+
+LogLine(f'Starting run with {len(remaining_indices)} subjects remaining.')
+for sub_ind in remaining_indices:
+  keep_running = True
+  while keep_running:
+    keep_running = False
+    total_answer_len = 0
+
+    outfilename = os.path.join(script_directory, 'qout', f'log_{sub_ind}.txt')
+    open(outfilename, 'w').close()
+
+    last_Q_res = os.path.join(script_directory, 'qout',
+                              f'sub{sub_ind:03}_Q_last.txt')
+
+    dfs = pd.Series(df.loc[sub_ind])
+    dfs['temp'] = 1.3
+    env = copy.deepcopy(os.environ)
+
+    CB = str(dfs['Counterbalance_Order'])
+    if CB == '1':
+      pass
+      # Setup ordering 1
+    elif CB == '2':
+      pass
+      # Setup ordering 2
+    else:
+      raise ValueError(f'Invalid CB type {CB} on subject {sub_ind}')
+
+    env['AI_NAME'] = 'Participant'
+    env['USER_NAME'] = 'Question'
+    env['AGE'] = str(dfs['Age'])
+    env['GENDER'] = {'1':'Male', '2':'Female', '3':'Other'}[str(dfs['Gender'])]
+    env['GENDER_LETTER'] = {'1':'A', '2':'B', '3':'C'}[str(dfs['Gender'])]
+    env['FILE_AINAME'] = 'quiz'
+    env['STATEDIR'] = os.path.join(env['HOME'], '.llm_quiz1')
+    out_prefix = os.path.join(script_directory, 'qout', f'sub{sub_ind:03d}_')
+    env['OUT_PREFIX'] = out_prefix
+    env['LLM_TEMP'] = str(dfs['temp'])
+
+    def QuizLevel(section, level='', output=''):
+      global total_answer_len
+      for item in section:
+        answer = ''
+        column = ''
+        print(output)
+        if isinstance(item, str):
+          output += item
+          continue
+        if 'section' in item:
+          output = QuizLevel(item['content'], f'{level}, {item["section"]}'
+              if level else item['section'], output)
+          if output is None:
+            return output
+        elif 'instruction' in item:
+          column = item['instruction']
+          output += item['content']
+          if 'answer' in item and item['answer']:
+            answer = item["answer"]
+            output += f'Participant: {answer}\n\n'
+        elif 'question' in item:
+          column = item['question']
+          output += item['content']
+          if item['question'] == 'Age':
+            item['answer'] = env['AGE']
+          elif item['question'] == 'Gender':
+            item['answer'] = env['GENDER_LETTER']
+          if 'answer' in item and item['answer']:
+            answer = item["answer"]
+            output += f'Participant: {answer}\n\n'
+          else:
+            output += 'Participant:'
+            OutfileAdd(outfilename, output)
+            output = ''
+            ret = subprocess.run([os.path.join(script_directory, 'setup-quiz'),
+                outfilename], env=env)
+            if ret.returncode != 0:
+              raise RuntimeError(f'llama.cpp exited with {ret.returncode}')
+
+            with open(last_Q_res, 'r') as fr:
+              answer = fr.readline().strip()
+        else:
+          raise ValueError(
+              f'Could not process with section = {section}, level = {level}')
+        if answer:
+          total_answer_len += len(answer)
+          dfout.loc[sub_ind, column] = answer
+          if total_answer_len > max_answer_len:
+            return None
+      return output
+
+    output = QuizLevel(survey)
+    # Exceeded max_answer_len, so rerun this subject.
+    if output is None:
+      keep_running = True
+      output = ''
+      LogLine(f'Rerunning subject {sub_ind} for exceeding max_answer_len')
+      continue
+
+    LogLine(f'Completed subject {sub_ind}')
+    OutfileAdd(outfilename, output)
+    output = ''
+
+    dfout.to_csv(outcsvfile, index_label='ID')
+
+
+LogLine(f'Completed run.')
+
